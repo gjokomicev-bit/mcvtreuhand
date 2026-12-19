@@ -2,25 +2,25 @@
   "name": "MCV Treuhand GmbH",
   "short_name": "MCV Treuhand",
   "description": "Treuhänder in Bern für Bauunternehmen, Handwerker & Immobilien. Buchhaltung, Steuern & Lohn: digital, persönlich, transparent.",
-  "start_url": "/test/",
-  "scope": "/test/",
+  "start_url": "/testsite/",
+  "scope": "/testsite/",
   "display": "standalone",
   "background_color": "#0d1822",
   "theme_color": "#0d1822",
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "/test/site/icon-192.png",
+      "src": "/testsite/site/icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/test/site/icon-512.png",
+      "src": "/testsite/site/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     },
     {
-      "src": "/test/site/icon-maskable-512.png",
+      "src": "/testsite/site/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
