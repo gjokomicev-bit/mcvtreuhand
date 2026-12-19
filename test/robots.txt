@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8"/>
+    <link rel="icon" type="image/png" href="/site/favicon.png"/>
+    <link rel="apple-touch-icon" href="/site/icon-192.png"/>
+
+    <!-- Fonts are self-hosted (Fontsource, imported in main.tsx), never loaded from Google's CDN -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="theme-color" content="#0d1822"/>
+    <link rel="manifest" href="/manifest.json"/>
+    <!-- The night of the preloader from the first paint, in a layer so the page styles still win once they load -->
+    <style>@layer early{html{background:#0d1822}}</style>
+
+    <title>MCV Treuhand · Treuhand, so einfach wie es sein sollte</title>
+    <meta
+        name="description"
+        content="Treuhänder in Bern für Bauunternehmen, Handwerker & Immobilien. Buchhaltung, Steuern & Lohn: digital, persönlich, transparent."
+    />
+    <!-- A concept on the demo server: not for search engines -->
+    <meta
+        name="robots"
+        content="noindex, nofollow"
+    />
+    <meta
+        property="og:type"
+        content="website"
+    />
+    <meta
+        property="og:title"
+        content="MCV Treuhand · Treuhand, so einfach wie es sein sollte"
+    />
+    <meta
+        property="og:description"
+        content="Treuhänder in Bern für Bauunternehmen, Handwerker & Immobilien. Buchhaltung, Steuern & Lohn: digital, persönlich, transparent."
+    />
+    <meta
+        property="og:image"
+        content="https://demo-mcv-treuhand.vekon.studio/site/og-image.png"
+    />
+    <meta
+        property="og:url"
+        content="https://demo-mcv-treuhand.vekon.studio/"
+    />
+    <meta
+        name="twitter:card"
+        content="summary_large_image"
+    />
+  <script type="module" crossorigin src="/assets/index-C844BRlv.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-dpbaFccp.css">
+</head>
+<body>
+<div id="root"></div>
+</body>
+</html>
